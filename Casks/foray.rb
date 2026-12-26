@@ -1,6 +1,6 @@
 cask "foray" do
-  version "0.10.10"
-  sha256 "35c23a58487532a98701bfc5f9a00518285fd440a802e9b2978de728c3ad489b"
+  version "0.10.11"
+  sha256 "e3f886d4318eaeabebbaa7c93f0e684340b49edcaadefdeb7c514855c450bfdd"
 
   url "https://github.com/emkey1/Foray/releases/download/v#{version}/Foray-#{version}.dmg"
   name "AOK-Foray"
