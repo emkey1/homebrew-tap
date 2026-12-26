@@ -1,6 +1,6 @@
 cask "starkindler" do
-  version "1.7.4"
-  sha256 "2f612118d5fe36f55af10d86234ac4fb3a81b275e01e759ea0da83a7e3a116a3"
+  version "1.7.5"
+  sha256 "5d2486cade9b59be4dc38193d280bc3ab97cc437507f9721b079c1377402a00c"
 
   url "https://github.com/emkey1/starkindler/releases/download/v#{version}/Starkindler-#{version}.dmg"
   name "Starkindler"
